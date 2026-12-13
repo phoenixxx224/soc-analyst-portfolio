@@ -66,6 +66,51 @@ Each investigation follows a structured workflow:
 
 [View Privileged Activity Investigation](02-privilege-escalation/README.md)
 
+### 003 — File Integrity Monitoring (FIM)
+
+**Focus:** Detecting unauthorised changes to monitored Linux files and directories.
+
+- Configured Wazuh File Integrity Monitoring for a dedicated test directory.
+- Simulated file creation, modification and deletion.
+- Investigated Wazuh Rules 550, 554 and 553.
+- Analysed file integrity alerts and documented the detection results.
+
+[View File Integrity Monitoring Investigation](03-file-integrity-monitoring/README.md)
+
+### 004 — Network Security Monitoring
+
+**Focus:** Network reconnaissance detection and traffic analysis using Suricata and Wazuh.
+
+- Generated network traffic to simulate a TCP SYN scan.
+- Configured Suricata detection using a custom local signature (SID 1000001).
+- Investigated Suricata alerts and corresponding Wazuh detection (Rule 86601).
+- Analysed network activity and documented the findings.
+
+[View Network Security Monitoring Investigation](04-network-security-monitoring/README.md)
+
+### 005 — Suricata HTTP Path Traversal Detection
+
+**Focus:** Detecting suspicious HTTP requests associated with path traversal attempts.
+
+- Simulated an HTTP path traversal request against a controlled test server.
+- Created a custom Suricata detection signature (SID 1000002).
+- Analysed the generated network alert and documented the detection logic.
+- Evaluated how network intrusion detection supports SOC investigations.
+
+[View Suricata IDS Investigation](05-suricata-ids/README.md)
+
+### 006 — Windows Sysmon Detection Engineering
+
+**Focus:** Windows process creation monitoring and custom Wazuh detection engineering.
+
+- Analysed Windows Sysmon Event ID 1 (Process Create).
+- Developed custom Wazuh Rule 100100 to detect Notepad process creation.
+- Validated the rule through Wazuh log testing.
+- Replayed an archived Sysmon event to validate manager-side ingestion, alert generation and indexing.
+- Documented the event attribution limitation associated with replaying archived telemetry.
+
+[View Windows Sysmon Detection Investigation](06-windows-sysmon-detection/README.md)
+
 ## Technical Skills Demonstrated
 
 - SIEM deployment and administration.
@@ -82,14 +127,9 @@ Each investigation follows a structured workflow:
 
 This portfolio is actively being developed. Planned investigations include:
 
-- File Integrity Monitoring (FIM).
-- Network reconnaissance detection.
-- Network intrusion detection with Suricata.
 - Linux incident response.
 - Phishing investigation.
 - Threat intelligence analysis.
-- Windows endpoint monitoring.
-- Detection engineering and custom Wazuh rules.
 - End-to-end SOC incident investigation.
 
 ## Disclaimer
