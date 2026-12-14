@@ -1,0 +1,49 @@
+PROJECT 07 - GOPHISH CAMPAIGN EVIDENCE
+Date: 2026-12-13 UTC
+Campaign: soc phishing
+Campaign ID: 3
+Campaign status: In progress
+
+CONFIRMED GOPHISH EVENTS
+
+23:28:47 UTC - Campaign Created
+23:28:47 UTC - Email Sent
+Recipient: soc-analyst@lab.local
+
+23:29:03 UTC - Clicked Link
+Recipient: soc-analyst@lab.local
+
+CAMPAIGN RESULT
+
+Final recorded status: Clicked Link
+Reported: No
+Credential submission: Not established
+Mail log records: 0
+
+WAZUH CORRELATION
+
+Rule 40704 - Level 5
+Systemd service failure for gophish.service.
+
+Rule 533 - Level 7
+New listening ports detected:
+127.0.0.1:3333 - GoPhish admin
+127.0.0.1:8080 - GoPhish campaign listener
+127.0.0.1:1025 - Local SMTP sink
+127.0.0.1:8025 - Local SMTP sink interface
+
+Rule 5402 - Level 3
+Successful sudo activity during service administration.
+
+ASSESSMENT
+
+GoPhish recorded a campaign email-sent event and
+a subsequent link-click event.
+
+Wazuh independently detected service failures,
+listening-port changes, and administrative activity.
+
+No credential submission or SMTP delivery confirmation
+is established by the evidence collected so far.
+
+All activity was conducted in an authorized lab.
