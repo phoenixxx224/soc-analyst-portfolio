@@ -1,0 +1,10 @@
+<group name="local,threat_intel,ioc,">
+
+  <rule id="100301" level="12">
+    <if_group>sshd</if_group>
+    <list field="srcip" lookup="match_key">etc/lists/project08-ip-iocs</list>
+    <description>Threat Intelligence: Known IOC source IP detected: $(srcip)</description>
+    <group>threat_intel,ioc,sshd,</group>
+  </rule>
+
+</group>
