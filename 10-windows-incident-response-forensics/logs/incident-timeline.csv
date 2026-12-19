@@ -1,0 +1,7 @@
+timestamp_utc,source,event_id,agent,observation,significance
+2026-12-19 09:58:05,Windows endpoint,Baseline,Windows-SOC-Endpoint,Incident baseline recorded,Initial system state documented
+2026-12-19 09:59:26.262,Sysmon,1,Windows-SOC-Endpoint,PowerShell process created and simulation marker written,Process creation telemetry generated
+2026-12-19 09:59:27.215,Wazuh,92027,Windows-SOC-Endpoint,PowerShell process spawned PowerShell instance,Low-level detection mapped to T1059.001
+2026-12-19 10:11:55.722,Sysmon,1,Windows-SOC-Endpoint,Fresh PowerShell process executed controlled test,Process creation evidence captured
+2026-12-19 10:11:56.881,Wazuh,92027,Windows-SOC-Endpoint,PowerShell process spawned PowerShell instance,Detection received by Wazuh manager
+2026-12-19 10:21:37.852,PowerShell Operational,4104,Windows-SOC-Endpoint,SOC-P10-4104-INGESTION-TEST script block received,Script Block Logging ingestion verified in archives

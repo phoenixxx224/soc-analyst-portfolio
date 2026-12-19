@@ -33,6 +33,7 @@ Each investigation follows a structured workflow:
 
 - **Ubuntu:** Hosts Wazuh Manager, Indexer and Dashboard and serves as the monitored Linux system.
 - **Kali Linux:** Used as the testing workstation and monitored endpoint.
+- **Windows 11:** Monitored endpoint used for Sysmon, Windows Security and PowerShell event investigations.
 - **Wazuh:** Collects and analyses security events from the lab environment.
 - **Filebeat:** Forwards Wazuh alerts to the Indexer for searching and investigation.
 
@@ -111,6 +112,59 @@ Each investigation follows a structured workflow:
 
 [View Windows Sysmon Detection Investigation](06-windows-sysmon-detection/README.md)
 
+### 007 — GoPhish Phishing Detection
+
+**Focus:** Monitoring phishing simulation activity and identifying suspicious email-related events.
+
+- Conducted a controlled phishing simulation using GoPhish.
+- Monitored campaign activity and email events.
+- Created custom Wazuh Rules 100201 and 100202 to identify relevant activity.
+- Reviewed campaign events and documented the detection results.
+- Used Mailpit for controlled email delivery and testing.
+
+**MITRE ATT&CK:** T1566 – Phishing.
+
+[View GoPhish Phishing Detection Investigation](07-gophish-phishing-detection/README.md)
+
+### 008 — Threat Intelligence and IOC Hunting
+
+**Focus:** Identifying activity associated with known indicators of compromise.
+
+- Created and registered a custom Wazuh IP indicator list.
+- Developed Wazuh Rule 100301 to detect events matching a test IOC.
+- Generated controlled authentication activity using a reserved test IP address.
+- Investigated the resulting alert and validated the IOC match.
+- Documented the detection logic and investigation findings.
+
+[View Threat Intelligence and IOC Hunting Investigation](08-threat-intelligence-ioc-hunting/README.md)
+
+### 009 — Windows Security Event Monitoring
+
+**Focus:** Monitoring Windows account activity and investigating security events through Wazuh.
+
+- Monitored Windows Security event logs from a Windows endpoint.
+- Investigated account creation, disablement and deletion events.
+- Analysed Security Event IDs 4720, 4725 and 4726.
+- Correlated endpoint events with telemetry received by the Wazuh manager.
+- Documented the investigation and supporting evidence.
+
+[View Windows Security Event Monitoring Investigation](09-windows-security-event-monitoring/README.md)
+
+### 010 — Windows Incident Response and Forensic Investigation
+
+**Focus:** Investigating Windows process execution and validating endpoint telemetry collection.
+
+- Investigated Sysmon Event ID 1 process creation telemetry.
+- Analysed Wazuh Rule 92027 and its MITRE ATT&CK mapping to T1059.001 (PowerShell).
+- Investigated PowerShell Script Block Logging through Event ID 4104.
+- Identified and corrected a missing PowerShell Operational event-channel collection configuration.
+- Verified that controlled Event ID 4104 telemetry reached the Wazuh manager archives.
+- Reconstructed an investigation timeline and documented findings, evidence and limitations.
+
+**MITRE ATT&CK:** T1059.001 – PowerShell.
+
+[View Windows Incident Response and Forensic Investigation](10-windows-incident-response-forensics/README.md)
+
 ## Technical Skills Demonstrated
 
 - SIEM deployment and administration.
@@ -122,15 +176,16 @@ Each investigation follows a structured workflow:
 - MITRE ATT&CK framework mapping.
 - Incident assessment and response documentation.
 - Linux command-line administration.
+- Windows endpoint monitoring and event log analysis.
+- Sysmon process creation investigation.
+- PowerShell Script Block Logging analysis.
+- IOC-based threat detection.
+- Phishing simulation monitoring.
+- Incident timeline reconstruction and forensic documentation.
 
 ## Future Investigations
 
-This portfolio is actively being developed. Planned investigations include:
-
-- Linux incident response.
-- Phishing investigation.
-- Threat intelligence analysis.
-- End-to-end SOC incident investigation.
+This portfolio is actively being developed, with future work focused on deeper Windows and Linux investigations, detection engineering improvements and more advanced SIEM correlation scenarios.
 
 ## Disclaimer
 

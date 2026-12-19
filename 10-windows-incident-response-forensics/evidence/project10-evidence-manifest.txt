@@ -1,0 +1,9 @@
+PROJECT 10 - WINDOWS INCIDENT RESPONSE & FORENSICS
+Evidence integrity manifest
+Date: 2026-12-19
+
+File: project10-4104-wazuh-evidence.json
+SHA256: c7d3aebee11d0ec911814e7ff1804a9603b467cb96dab843c40e880d7e4a4278
+
+File: project10-sysmon-wazuh-evidence.json
+SHA256: f282e10697ff083431a0935589f6c4a6b95bd4c72d88136b9739462aed0db232
