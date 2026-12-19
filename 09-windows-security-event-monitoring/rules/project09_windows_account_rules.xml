@@ -1,0 +1,27 @@
+<group name="windows,windows_security,project09,">
+
+  <rule id="100401" level="10">
+    <field name="win.system.eventID">^4720$</field>
+    <description>Project 09: Windows user account created</description>
+    <mitre>
+      <id>T1136.001</id>
+    </mitre>
+  </rule>
+
+  <rule id="100402" level="8">
+    <field name="win.system.eventID">^4722$</field>
+    <description>Project 09: Windows user account enabled</description>
+    <mitre>
+      <id>T1098</id>
+    </mitre>
+  </rule>
+
+  <rule id="100403" level="10">
+    <field name="win.system.eventID">^4724$</field>
+    <description>Project 09: Windows account password reset attempted</description>
+    <mitre>
+      <id>T1098</id>
+    </mitre>
+  </rule>
+
+</group>
