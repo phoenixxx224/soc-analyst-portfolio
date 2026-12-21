@@ -1,6 +1,6 @@
 # SOC Analyst Portfolio
 
-Hands-on cybersecurity investigations focused on security monitoring, SIEM operations, threat detection, log analysis and incident response.
+Hands-on cybersecurity portfolio covering Security Operations Center (SOC) investigations, SIEM monitoring, threat detection, incident response and Identity and Access Management (IAM).
 
 This repository documents my practical transition into Security Operations Center (SOC) analysis through a home lab built with Wazuh, Ubuntu Linux and Kali Linux.
 
@@ -22,7 +22,7 @@ Each investigation follows a structured workflow:
 | Component | Technology |
 |---|---|
 | SIEM | Wazuh 4.14.11 |
-| Operating system | Ubuntu 24.04.5 LTS |
+| Operating systems | Ubuntu 24.04.5 LTS, Windows 11 and Windows Server 2025 |
 | Security testing system | Kali Linux |
 | Log collection and forwarding | Wazuh Agent and Filebeat |
 | Search and storage | Wazuh Indexer |
@@ -34,6 +34,7 @@ Each investigation follows a structured workflow:
 - **Ubuntu:** Hosts Wazuh Manager, Indexer and Dashboard and serves as the monitored Linux system.
 - **Kali Linux:** Used as the testing workstation and monitored endpoint.
 - **Windows 11:** Monitored endpoint used for Sysmon, Windows Security and PowerShell event investigations.
+- **Windows Server 2025:** Active Directory Domain Services lab environment used for identity administration and security monitoring.
 - **Wazuh:** Collects and analyses security events from the lab environment.
 - **Filebeat:** Forwards Wazuh alerts to the Indexer for searching and investigation.
 
@@ -165,6 +166,24 @@ Each investigation follows a structured workflow:
 
 [View Windows Incident Response and Forensic Investigation](10-windows-incident-response-forensics/README.md)
 
+### 011 — Active Directory Security Monitoring
+
+**Focus:** Active Directory administration, identity lifecycle events and privileged group monitoring.
+
+- Deployed and configured Active Directory Domain Services in a Windows Server 2025 lab.
+- Created and organised domain users, organisational units (OUs) and security groups.
+- Configured group memberships for Finance, HR, IT and backup operations.
+- Configured NTFS permissions for a Finance directory and documented the access control settings.
+- Enabled auditing for user account management and security group management.
+- Integrated the domain controller with Wazuh Agent 4.14.11.
+- Investigated account creation (4720), account enablement (4722), account modification (4738) and account deletion (4726).
+- Analysed global security group membership changes (4728 and 4729).
+- Developed and validated custom Wazuh Rule 100501 to detect Domain Admins membership changes.
+
+**MITRE ATT&CK:** T1098 – Account Manipulation.
+
+[View Active Directory Security Monitoring Investigation](11-active-directory-security-monitoring/README.md)
+
 ## Technical Skills Demonstrated
 
 - SIEM deployment and administration.
@@ -182,10 +201,17 @@ Each investigation follows a structured workflow:
 - IOC-based threat detection.
 - Phishing simulation monitoring.
 - Incident timeline reconstruction and forensic documentation.
+- Active Directory Domain Services administration.
+- Identity provisioning, enablement and deprovisioning.
+- Organisational Unit and security group management.
+- Privileged group membership monitoring.
+- Windows account and group management auditing.
+- NTFS access control and permission configuration.
+- Custom Wazuh detection engineering for IAM events.
 
 ## Future Investigations
 
-This portfolio is actively being developed, with future work focused on deeper Windows and Linux investigations, detection engineering improvements and more advanced SIEM correlation scenarios.
+This portfolio is actively being developed, with future work focused on privileged account monitoring, authentication and MFA investigations, identity lifecycle management and advanced IAM misconfiguration detection.
 
 ## Disclaimer
 
@@ -195,4 +221,4 @@ No unauthorised systems are targeted.
 
 ---
 
-**Portfolio focus:** Security Monitoring | Threat Detection | SIEM | Incident Investigation | Incident Response
+**Portfolio focus:** SOC Operations | SIEM | Threat Detection | Incident Response | Active Directory | IAM

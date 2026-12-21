@@ -1,0 +1,9 @@
+<group name="windows,windows_security,project11,privileged_group_change,">
+  <rule id="100501" level="14">
+    <if_sid>60159</if_sid>
+    <description>Critical Domain Admins membership change detected</description>
+    <mitre>
+      <id>T1098</id>
+    </mitre>
+  </rule>
+</group>
