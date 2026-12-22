@@ -1,0 +1,20 @@
+2026-12-22 08:12:05,864 WARN  [org.keycloak.models.sessions.infinispan.InfinispanStickySessionEncoderProviderFactory] (main) The option `shouldAttachRoute` is deprecated and will be removed in a future release. Disable it by setting `spi-sticky-session-encoder--infinispan--should-attach-route` to `false`
+2026-12-22 08:12:08,948 INFO  [org.infinispan.CONTAINER] (main) ISPN000974: Virtual threads support: disabled
+2026-12-22 08:12:11,025 INFO  [org.hibernate.orm.jdbc.batch] (JPA Startup Thread) HHH100501: Automatic JDBC statement batching enabled (maximum batch size 32)
+2026-12-22 08:12:11,144 WARN  [org.keycloak.common.Profile] (main) Deprecated features identity-brokering-api:v1, twitter-broker:v1 enabled by default. Check the upgrading guide for steps to use later versions if available.
+2026-12-22 08:12:11,197 INFO  [org.keycloak.models.workflow.WorkflowsEventListenerFactory] (main) Workflow runner task scheduled: next execution at 20:12:11, then every PT12H
+2026-12-22 08:12:13,378 INFO  [org.keycloak.quarkus.runtime.storage.database.liquibase.QuarkusJpaUpdaterProvider] (main) Initializing database schema. Using changelog META-INF/jpa-changelog-master.xml
+2026-12-22 08:12:25,755 INFO  [org.infinispan.CONTAINER] (main) ISPN000556: Starting user marshaller 'org.infinispan.commons.marshall.ImmutableProtoStreamMarshaller'
+2026-12-22 08:12:26,311 INFO  [org.keycloak.connections.infinispan.DefaultInfinispanConnectionProviderFactory] (main) Node name: node_53192, Site name: null, Cluster name: ISPN
+2026-12-22 08:12:27,053 INFO  [org.keycloak.services] (main) KC-SERVICES0050: Initializing master realm
+2026-12-22 08:12:32,301 INFO  [org.keycloak.services] (main) KC-SERVICES0077: Created temporary admin user with username project13admin
+2026-12-22 08:12:32,539 INFO  [org.keycloak.services.resources.KeycloakApplication] (main) Bootstrap completed in 21.391000 seconds
+2026-12-22 08:12:32,698 INFO  [io.quarkus] (main) Keycloak 26.8.3 on JVM (powered by Quarkus 3.40.2) started in 29.544s. Listening on: http://0.0.0.0:8080
+2026-12-22 08:12:32,698 INFO  [io.quarkus] (main) Profile dev activated. 
+2026-12-22 08:12:32,698 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, jdbc-h2, keycloak, narayana-jta, opentelemetry, rest, rest-jackson, smallrye-context-propagation, vertx]
+2026-12-22 08:39:26,916 WARN  [org.keycloak.events] (executor-thread-22) type="CUSTOM_REQUIRED_ACTION_ERROR", realmId="abc74568-f952-45ad-bffe-59d73ea1b8cb", realmName="soc-lab", clientId="account-console", userId="[REDACTED]", ipAddress="172.17.0.1", error="expired_code", code_id="[REDACTED]"
+2026-12-22 08:51:07,851 WARN  [org.keycloak.events] (executor-thread-36) type="LOGIN_ERROR", realmId="abc74568-f952-45ad-bffe-59d73ea1b8cb", realmName="soc-lab", clientId="account-console", userId="[REDACTED]", ipAddress="172.17.0.1", error="invalid_user_credentials", auth_method="openid-connect", auth_type="code", redirect_uri="http://127.0.0.1:8080/realms/soc-lab/account/account-security/device-activity", code_id="[REDACTED]", username="mfa-test-user"
+2026-12-22 09:53:26,983 WARN  [org.keycloak.events] (executor-thread-39) type="LOGIN_ERROR", realmId="abc74568-f952-45ad-bffe-59d73ea1b8cb", realmName="soc-lab", clientId="account-console", userId="[REDACTED]", ipAddress="172.17.0.1", error="expired_code", restart_after_timeout="true"
+2026-12-22 09:55:43,227 WARN  [org.keycloak.events] (executor-thread-39) type="REFRESH_TOKEN_ERROR", realmId="f8b24078-9cb3-4021-9ba1-db9d08bdab94", realmName="master", clientId="security-admin-console", userId="[REDACTED]", ipAddress="172.17.0.1", error="invalid_token", reason="Token is not active", grant_type="refresh_token", client_auth_method="client-secret"
+2026-12-22 10:17:36,832 INFO  [com.arjuna.ats.jbossatx] (Shutdown thread) ARJUNA032014: Stopping transaction recovery manager
+2026-12-22 10:17:37,165 INFO  [io.quarkus] (Shutdown thread) Keycloak stopped in 2.834s
