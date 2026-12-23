@@ -28,6 +28,7 @@ Each investigation follows a structured workflow:
 | Search and storage | Wazuh Indexer |
 | Visualisation | Wazuh Dashboard |
 | Virtualisation | Oracle VirtualBox |
+| Identity and authentication | Keycloak 26.8.3 |
 
 ### Lab Architecture
 
@@ -184,6 +185,60 @@ Each investigation follows a structured workflow:
 
 [View Active Directory Security Monitoring Investigation](11-active-directory-security-monitoring/README.md)
 
+### 012 — Privileged Account Monitoring
+
+**Focus:** Monitoring sensitive privilege use and investigating privileged account activity on Windows Server 2025.
+
+- Configured auditing for Sensitive Privilege Use.
+- Monitored Windows Security Event IDs 4673 and 4674.
+- Developed custom Wazuh Rules 100601 and 100602.
+- Investigated privileged activity alerts and documented detection limitations.
+- Analysed how privileged operations can be monitored and escalated by a SOC analyst.
+
+[View Privileged Account Monitoring Investigation](12-privileged-account-monitoring/README.md)
+
+### 013 — MFA and Authentication Monitoring
+
+**Focus:** Monitoring Keycloak authentication activity and detecting authentication failures through Wazuh.
+
+- Deployed Keycloak 26.8.3 in a controlled Docker environment.
+- Configured a test realm and enrolled a test account in TOTP-based MFA.
+- Integrated Keycloak authentication logs with Wazuh.
+- Created a custom decoder and Rules 100701, 100702 and 100703.
+- Investigated successful logins, invalid credentials and possible OTP-related failures.
+- Documented detection behaviour and the importance of distinguishing general credential failures from confirmed OTP failures.
+
+[View MFA and Authentication Monitoring Investigation](13-mfa-authentication-monitoring/README.md)
+
+### 014 — Identity Lifecycle Management and Access Governance
+
+**Focus:** Monitoring identity changes, department transfers, account disablement and access revocation in Active Directory.
+
+- Used Active Directory Users and Computers to manage department group membership.
+- Transferred a lab user from `GG_Finance` to `GG_HR`.
+- Investigated Windows Security Event IDs 4728 and 4729.
+- Disabled an account during an offboarding exercise using Event ID 4725.
+- Removed the disabled account from its remaining department group.
+- Correlated the identity lifecycle operations through Wazuh Agent 004 on IAM-DC01.
+- Preserved screenshots and documented the access governance workflow.
+
+[View Identity Lifecycle Management and Access Governance](14-identity-lifecycle-management/README.md)
+
+### 015 — SOC Alert Triage, Incident Investigation and Case Management
+
+**Focus:** Demonstrating a structured Tier 1 SOC investigation workflow across multiple security telemetry sources.
+
+- Investigated SSH authentication events and correlated successful and failed logins.
+- Analysed Windows PowerShell process execution using Sysmon telemetry.
+- Reconstructed Active Directory group membership changes and account offboarding activity.
+- Investigated Keycloak authentication failures and custom Wazuh detection behaviour.
+- Created four individual investigation case reports with supporting screenshots.
+- Maintained a central incident register and consolidated investigation report.
+- Documented alert classifications, event timelines, MITRE ATT&CK context, limitations and recommended analyst actions.
+
+[View SOC Alert Triage and Incident Investigation](15-soc-alert-triage-incident-investigation/README.md)
+
+
 ## Technical Skills Demonstrated
 
 - SIEM deployment and administration.
@@ -209,9 +264,18 @@ Each investigation follows a structured workflow:
 - NTFS access control and permission configuration.
 - Custom Wazuh detection engineering for IAM events.
 
-## Future Investigations
+- Privileged account monitoring and sensitive privilege auditing.
+- Keycloak authentication log analysis.
+- Multi-factor authentication (MFA) monitoring.
+- Identity lifecycle management and access governance.
+- Account offboarding and access revocation.
+- SOC case management and incident register maintenance.
+- Cross-platform alert correlation and investigation.
+- Evidence-based incident classification and escalation recommendations.
 
-This portfolio is actively being developed, with future work focused on privileged account monitoring, authentication and MFA investigations, identity lifecycle management and advanced IAM misconfiguration detection.
+## Further Development
+
+The portfolio will continue to expand through additional SOC investigation scenarios, detection engineering, threat hunting, security automation and improvements to existing lab detections and documentation.
 
 ## Disclaimer
 
