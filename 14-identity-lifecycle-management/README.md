@@ -251,18 +251,33 @@ MITRE mappings are investigative context, not proof of malicious activity. The o
 
 ## 10. Evidence Collected
 
-Screenshots are stored in the `screenshots/` directory.
+The following screenshots provide visual evidence of the identity lifecycle activities performed and the corresponding Wazuh detections.
 
-| Screenshot | Evidence |
-|---|---|
-| `01-finance-membership-before-transfer.png` | Initial Finance group membership |
-| `02-hr-membership-after-transfer.png` | HR group membership after transfer |
-| `03-offboarding-account-disabled.png` | First part of Wazuh account disablement evidence |
-| `03-offboarding-account-disabled-2.png` | Second part of Wazuh account disablement evidence |
-| `04-offboarding-group-access-revoked.png` | First part of Wazuh group access revocation evidence |
-| `04-offboarding-group-access-revoked-2.png` | Second part of Wazuh group access revocation evidence |
+### 10.1 Department Transfer — Finance to HR
 
-The paired screenshots preserve different portions of the same evidence views and are intentionally retained.
+**Before transfer: David Wilson was a member of GG_Finance.**
+
+![Finance group membership before transfer](screenshots/01-finance-membership-before-transfer.png)
+
+**After transfer: David Wilson was added to GG_HR.**
+
+![HR group membership after transfer](screenshots/02-hr-membership-after-transfer.png)
+
+### 10.2 Offboarding — Account Disablement
+
+**Wazuh detection: User account disabled (Event ID 4725).**
+
+![Account disablement alert - Part 1](screenshots/03-offboarding-account-disabled.png)
+
+![Account disablement alert - Part 2](screenshots/03-offboarding-account-disabled-2.png)
+
+### 10.3 Offboarding — Group Access Revocation
+
+**Wazuh detection: David Wilson removed from GG_HR (Event ID 4729).**
+
+![HR group access revocation - Part 1](screenshots/04-offboarding-group-access-revoked.png)
+
+![HR group access revocation - Part 2](screenshots/04-offboarding-group-access-revoked-2.png)
 
 ## 11. Skills Demonstrated
 
